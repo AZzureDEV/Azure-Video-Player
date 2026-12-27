@@ -38,6 +38,9 @@ https://github.com/AZzureDEV/Azure-Video-Player/blob/main/icon.png
   Windows build 20261210  →  https://github.com/shinchiro/mpv-winbuild-cmake
 
 
+
+
+
 -------- Francais --------
 
 AZZURE VIDEO PLAYER  ·  v1.0.0
