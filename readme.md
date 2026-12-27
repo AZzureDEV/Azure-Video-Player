@@ -2,7 +2,7 @@
 
 AZZURE VIDEO PLAYER  ·  v1.0.0
 Your videos, without the wait.
-
+https://github.com/AZzureDEV/Azure-Video-Player/blob/main/icon.png
 ▌ FEATURES
   ▶ Wide range of formats thanks to libmpv
   ▶ Fullscreen with auto-hiding control bar
