@@ -1,5 +1,9 @@
 ﻿-------- English --------
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AZzureDEV/Azure-Video-Player/main/icon.png" alt="Icône Azure Video Player" width="15%">
+</p>
+
 AZZURE VIDEO PLAYER  ·  v1.0.0
 Your videos, without the wait.
 https://github.com/AZzureDEV/Azure-Video-Player/blob/main/icon.png
