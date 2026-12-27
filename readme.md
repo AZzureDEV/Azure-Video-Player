@@ -41,7 +41,9 @@ https://github.com/AZzureDEV/Azure-Video-Player/blob/main/icon.png
 
 
 
--------- Francais --------
+-------- 🟦⬜🟧 Francais 🟦⬜🟧 -------- 
+
+
 
 AZZURE VIDEO PLAYER  ·  v1.0.0
 Tes vidéos, sans attendre.
